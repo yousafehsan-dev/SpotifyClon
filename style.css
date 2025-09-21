@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Knewave&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: aliceblue;
+}
+
+.brand img {
+    width: 61px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+
+    font-family: "Roboto", sans-serif;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    height: 65px;
+    background-color: #000000;
+    color: white;
+}
+
+nav ul li {
+    padding: 23px 18px;
+}
+
+.contanier {
+    min-height: 70vh;
+    background-color: #000000;
+    color: white;
+    display: flex;
+    margin: 23px auto;
+    width: 70%;
+    border-radius: 13px;
+    background-image: url(back.png.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+/* img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+} */
+
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+}
+
+.bootom {
+    position: sticky;
+    height: 130px;
+    background-color: #030303;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: white;
+    flex-direction: column;
+
+}
+
+#myprocessbar {
+    width: 80vh;
+    cursor: pointer;
+}
+
+.icon {
+    margin-top: 15px;
+    size: 100px;
+}
+
+.icon i {
+    cursor: pointer;
+}
+
+.songItem {
+    height: 50px;
+    display: flex;
+    background-color: #6e2a59;
+    width: 80%;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    margin: 8px 10px;
+
+}
+
+.songItem img {
+    width: 42px;
+    margin: 0 23px;
+    border-radius: 20px;
+    font-family: "Roboto", sans-serif;
+}
+.songItem span{
+     font-family: "Roboto", sans-serif;
+}
+
+.timestem {
+    margin: 0 23px;
+
+}
+
+.timestem i {
+    cursor: pointer;
+}
+
+.songitemcont {
+    margin-top: 45px;
+}
+
+.songinfo {
+    position: absolute;
+    left: 22vw;
+    font-family: "Roboto", sans-serif;
+}
+
+.songinfo img {
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
+body{
+    background-color: #272632;
+}
